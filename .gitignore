@@ -1,0 +1,13 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Gramps runtime artifacts if copied in later
+*.bak
+*.log
